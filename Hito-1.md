@@ -1,6 +1,6 @@
 # Autoevaluación SEMAT 
 
-StakeHolders 
+### StakeHolders 
 
 En nuestro proyecto de visualización de imágenes DICOM, como grupo hemos identificado los siguientes stakeholders: 
 
@@ -40,7 +40,7 @@ Ejemplos y Evidencia: 
 -   Identificación de problemas comunicacionales: Necesitamos mejorar la comunicación con el encargado del proyecto y realizaremos reuniones para obtener feedback respecto a nuestro proyecto. 
     
 
-Requirements 
+### Requirements 
 
 Para el proyecto hemos de definido los siguientes requerimientos claves ya sean funcionales o no funcionales: 
 
@@ -77,7 +77,7 @@ Ejemplos y evidencia: 
 -   Seguridad de usuarios: Estamos diseñando un sistema de roles basado en permisos, donde los administradores tienen acceso completo y los usuarios solo pueden acceder relevante a su rol (como doctores v/s radiólogos) 
     
 
-Software Systems 
+### Software Systems 
 
 El sistema de software que estamos desarrollando para el visualizador incluye los siguiente componentes clave: 
 
@@ -129,7 +129,7 @@ Ejemplos y Evidencia: 
 -   Encriptación y Compliance: Asegurar que todos los datos sensibles están cifrados tanto en tránsito como en uso. 
     
 
-Team 
+### Team 
 
 El equipo responsable del desarrollo de esta aplicación está compuesto por: Nicolás Berenguela, Muryel Constanzo y Laura Leiva. Cada miembro tiene roles y responsabilidades dentro del equipo donde podemos atacar las areas claves como: 
 
@@ -172,7 +172,7 @@ Ejemplos y Evidencia: 
 -   FeedBack regular: Establecer un proceso de feedback continuo donde los miembros puedan compartir sus experiencias y sugerencias para mejorar la dinámica del equipo 
     
 
-Work 
+### Work 
 
 El trabajo en el desarrollo del visualizador de imágenes DICOM se ha estructurado en varias fases, desde la planificación y diseño hasta la implementación y pruebas. Las tareas se han distribuido de manera que cada miembro del equipo pueda enfocarse en sus áreas de preferencia, lo que lleva a un avance equilibrado del proyecto 
 
@@ -209,7 +209,7 @@ Ejemplos y Evidencia: 
 -   Lista de Tareas: Falta implementar alguna aplicación como Trello para mantener un tablero donde el equipo pueda hacer seguimiento del progreso y ajustar las prioridades según sea necesario. 
     
 
-Way of Working 
+### Way of Working 
 
 El equipo realiza una serie de prácticas para gestionar el desarrollo del visualizador de imágenes DICOM. Estas prácticas están diseñadas para facilitar la colaboración, la eficiencia en el desarrollo y por ende la calidad del producto final. 
 
@@ -241,7 +241,7 @@ Ejemplos y Evidencia: 
 -   Implementar Tablero Trello: Implementar la aplicación de Trello al Workspace para poder trabajar con un flujo de trabajo más claro y conciso. 
     
 
-Oportunidad 
+### Oportunidad 
 
 Aqui nos centraremos en la identificación de áreas en las que le proyecto puede mejorar y crecer. 
 
