@@ -279,7 +279,80 @@ Estas oportunidades identificadas pueden mejorar significativamente el proyecto,
 -   Realizar una revisión exhaustiva de los nuevos requisitos para asegurarse de que están completamente comprendidos y documentados.
 -   Reajustar la planificación del proyecto para reflejar los cambios en los requisitos, asegurando que todas las tareas y metas estén alineadas con las nuevas expectativas.
 
-* * *
 
 Al priorizar **WORK** y **Requirements**, estás enfocándote en aspectos fundamentales que, si se gestionan adecuadamente, permitirán que el proyecto avance de manera más fluida y efectiva, alineándose con las expectativas y entregando un producto de calidad.
 
+
+# Identificación de Riesgos
+
+**1\. Riesgo: Cambios en los Requerimientos del Proyecto**
+
+-   **Descripción:** Cambios inesperados en los requerimientos del proyecto por parte de los enecargados
+-   **Objetivo Afectado:** Desarrollo y planificación.
+-   **Impacto:** Alto.
+-   **Probabilidad de Ocurrencia:** Alta.
+-   **Medidas de Mitigación:**
+
+-   Establecer reuniones periódicas con el encargado del proyecto para revisar los requisitos.
+-   Documentar todos los cambios solicitados y actualizar la planificación en consecuencia.
+
+-   **Estado del Riesgo:** Activo y no mitigado.
+-   **Exposición:** Alta
+
+**2\. Riesgo: Retrasos en la Integración del Sistema**
+
+-   **Descripción:** Retrasos en la integración de los diferentes componentes del sistema
+-   **Objetivo Afectado:** Despliegue en producción.
+-   **Impacto:** Alto.
+-   **Probabilidad de Ocurrencia:** Media.
+-   **Medidas de Mitigación:**
+
+-   Planificar pruebas de integración regulares.
+-   Utilizar herramientas de CI/CD (Integración Continua/Despliegue Continuo).
+
+-   **Estado del Riesgo:** Activo y mitigado.
+-   **Exposición:** Alta (Alto impacto x Media probabilidad).
+
+**3\. Riesgo: Vulnerabilidades de Seguridad**
+
+-   **Descripción:** Posibilidad de brechas de seguridad en la aplicación que puedan comprometer la información de los pacientes.
+-   **Objetivo Afectado:** Seguridad de la información.
+-   **Impacto:** Alto.
+-   **Probabilidad de Ocurrencia:** Media.
+-   **Medidas de Mitigación:**
+
+-   Implementar prácticas de seguridad como cifrado de datos y autenticación JWT.
+-   Realizar auditorías de seguridad periódicas.
+
+-   **Estado del Riesgo:** Activo y mitigado.
+-   **Exposición:** Alta (Alto impacto x Media probabilidad).
+
+**4\. Riesgo: Baja Performance del Sistema**
+
+-   **Descripción:** El sistema puede no cumplir con los requisitos de rendimiento, como el tiempo de carga de imágenes.
+-   **Objetivo Afectado:** Experiencia del usuario.
+-   **Impacto:** Medio.
+-   **Probabilidad de Ocurrencia:** Alta.
+-   **Medidas de Mitigación:**
+
+-   Optimizar el código y la base de datos.
+-   Implementar almacenamiento en caché y optimización de la carga de datos.
+
+-   **Estado del Riesgo:** Activo y mitigado.
+-   **Exposición:** Alta (Medio impacto x Alta probabilidad).
+
+**5\. Riesgo: Desconocimiento de Nuevas Tecnologías por Parte del Equipo**
+
+-   **Descripción:** Los miembros del equipo pueden no estar familiarizados con las nuevas tecnologías utilizadas en el proyecto
+-   **Objetivo Afectado:** Productividad y eficiencia del equipo.
+-   **Impacto:** Medio.
+-   **Probabilidad de Ocurrencia:** Media.
+-   **Medidas de Mitigación:**
+
+-   Organizar talleres de capacitación y aprendizaje.
+-   Promover la formación continua y el intercambio de conocimientos entre los miembros del equipo.
+
+-   **Estado del Riesgo:** Activo y mitigado.
+-   **Exposición:** Media
+
+-   **Exposición:** Media
