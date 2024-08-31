@@ -285,7 +285,7 @@ Al priorizar **WORK** y **Requirements**, estás enfocándote en aspectos fundam
 
 # Identificación de Riesgos
 
-## 1\. Cambios en los Requerimientos del Proyecto
+###  1\. Cambios en los Requerimientos del Proyecto
 
 -   **Descripción:** Cambios inesperados en los requerimientos del proyecto por parte de los enecargados
 -   **Objetivo Afectado:** Desarrollo y planificación.
