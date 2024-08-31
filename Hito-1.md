@@ -252,3 +252,35 @@ Mejorar la coordinación del equipo: Optimizar la coordinación entre los miembr
 Ampliación de la Documentación: Mejorar la comunicación del proyecto para facilitar la compresión y el mantenimiento del sistema. Se logrará mediante la actualización constante de la documentación técnica para incluir detalles más específicos de la arquitectura. 
 
 Estas oportunidades identificadas pueden mejorar significativamente el proyecto, tanto en eficiencia como en calidad. Abordar estas áreas lo antes posible será de vital importancia para asegurar cumplir las fechas de entregas y poder entregar una mayor satisfacción al usuario final
+
+----------------------------------------------------------------------------------------------
+# Las 2 Alphas mas prioridad
+
+### Prioridad 1: **WORK**
+
+**Motivo**: La organización y gestión del trabajo son esenciales para el éxito del proyecto, y actualmente, esta área presenta desafíos que podrían afectar significativamente el progreso. Aunque se han establecido algunos procesos y herramientas, la falta de una buena organización está impidiendo que el equipo trabaje de manera óptima. Esto incluye problemas con la coordinación entre los miembros del equipo, la asignación de tareas, y la integración del trabajo realizado en diferentes frentes.
+
+**Impacto**: Si el alpha de WORK no se aborda adecuadamente, es probable que el proyecto experimente retrasos y conflictos en la integración de componentes, lo que podría llevar a una disminución de la calidad del producto final. La falta de una estructura de trabajo clara también puede afectar la moral del equipo y la eficiencia general.
+
+**Acciones Propuestas**:
+
+-   Mejorar la planificación y la asignación de tareas para asegurar que cada miembro del equipo esté enfocado en actividades específicas y de alta prioridad.
+-   Incrementar la comunicación y coordinación entre los miembros del equipo para garantizar que todos estén alineados en los objetivos y métodos.
+-   Implementar una metodología ágil más rigurosa, con revisiones periódicas del progreso y ajustes necesarios para mantener el proyecto en curso.
+
+### Prioridad 2: **Requirements**
+
+**Motivo**: Los requisitos del proyecto han cambiado drásticamente, lo que presenta un riesgo significativo para el éxito del proyecto. Los cambios en los requerimientos pueden afectar todas las etapas del desarrollo, desde la planificación hasta la implementación y prueba. Actualmente, el equipo está en proceso de ajustar los detalles específicos de los requisitos, lo que significa que hay una necesidad urgente de reevaluar y redefinir las metas del proyecto para alinearlas con los nuevos requisitos.
+
+**Impacto**: Si los nuevos requisitos no se integran de manera efectiva en el plan de trabajo, el equipo corre el riesgo de desarrollar funcionalidades que no se alinean con las expectativas del cliente o usuario final. Esto puede llevar a un producto final que no cumpla con las necesidades, resultando en retrabajo, frustración y potenciales sobrecostos.
+
+**Acciones Propuestas**:
+
+-   Realizar una revisión exhaustiva de los nuevos requisitos para asegurarse de que están completamente comprendidos y documentados.
+-   Reajustar la planificación del proyecto para reflejar los cambios en los requisitos, asegurando que todas las tareas y metas estén alineadas con las nuevas expectativas.
+-   Mantener una comunicación continua con los stakeholders para asegurarse de que cualquier cambio adicional en los requisitos se identifique y se gestione de manera oportuna.
+
+* * *
+
+Al priorizar **WORK** y **Requirements**, estás enfocándote en aspectos fundamentales que, si se gestionan adecuadamente, permitirán que el proyecto avance de manera más fluida y efectiva, alineándose con las expectativas y entregando un producto de calidad.
+
