@@ -285,7 +285,7 @@ Al priorizar **WORK** y **Requirements**, estás enfocándote en aspectos fundam
 
 # Identificación de Riesgos
 
-**1\. Riesgo: Cambios en los Requerimientos del Proyecto**
+###1\. Riesgo: Cambios en los Requerimientos del Proyecto
 
 -   **Descripción:** Cambios inesperados en los requerimientos del proyecto por parte de los enecargados
 -   **Objetivo Afectado:** Desarrollo y planificación.
@@ -299,7 +299,7 @@ Al priorizar **WORK** y **Requirements**, estás enfocándote en aspectos fundam
 -   **Estado del Riesgo:** Activo y no mitigado.
 -   **Exposición:** Alta
 
-**2\. Riesgo: Retrasos en la Integración del Sistema**
+### 2\. Riesgo: Retrasos en la Integración del Sistema
 
 -   **Descripción:** Retrasos en la integración de los diferentes componentes del sistema
 -   **Objetivo Afectado:** Despliegue en producción.
@@ -313,7 +313,7 @@ Al priorizar **WORK** y **Requirements**, estás enfocándote en aspectos fundam
 -   **Estado del Riesgo:** Activo y mitigado.
 -   **Exposición:** Alta (Alto impacto x Media probabilidad).
 
-**3\. Riesgo: Vulnerabilidades de Seguridad**
+### 3\. Riesgo: Vulnerabilidades de Seguridad
 
 -   **Descripción:** Posibilidad de brechas de seguridad en la aplicación que puedan comprometer la información de los pacientes.
 -   **Objetivo Afectado:** Seguridad de la información.
@@ -327,7 +327,7 @@ Al priorizar **WORK** y **Requirements**, estás enfocándote en aspectos fundam
 -   **Estado del Riesgo:** Activo y mitigado.
 -   **Exposición:** Alta (Alto impacto x Media probabilidad).
 
-**4\. Riesgo: Baja Performance del Sistema**
+### 4\. Riesgo: Baja Performance del Sistema
 
 -   **Descripción:** El sistema puede no cumplir con los requisitos de rendimiento, como el tiempo de carga de imágenes.
 -   **Objetivo Afectado:** Experiencia del usuario.
@@ -341,7 +341,7 @@ Al priorizar **WORK** y **Requirements**, estás enfocándote en aspectos fundam
 -   **Estado del Riesgo:** Activo y mitigado.
 -   **Exposición:** Alta (Medio impacto x Alta probabilidad).
 
-**5\. Riesgo: Desconocimiento de Nuevas Tecnologías por Parte del Equipo**
+### 5\. Riesgo: Desconocimiento de Nuevas Tecnologías por Parte del Equipo
 
 -   **Descripción:** Los miembros del equipo pueden no estar familiarizados con las nuevas tecnologías utilizadas en el proyecto
 -   **Objetivo Afectado:** Productividad y eficiencia del equipo.
