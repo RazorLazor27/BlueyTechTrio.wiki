@@ -266,7 +266,7 @@ Estas oportunidades identificadas pueden mejorar significativamente el proyecto,
 
 -   Mejorar la planificación y la asignación de tareas para asegurar que cada miembro del equipo esté enfocado en actividades específicas y de alta prioridad.
 -   Incrementar la comunicación y coordinación entre los miembros del equipo para garantizar que todos estén alineados en los objetivos y métodos.
--   Implementar una metodología ágil más rigurosa, con revisiones periódicas del progreso y ajustes necesarios para mantener el proyecto en curso.
+-   Implementar una metodología ágil, con revisiones periódicas del progreso y ajustes necesarios para mantener el proyecto en curso.
 
 ### Prioridad 2: **Requirements**
 
@@ -278,7 +278,6 @@ Estas oportunidades identificadas pueden mejorar significativamente el proyecto,
 
 -   Realizar una revisión exhaustiva de los nuevos requisitos para asegurarse de que están completamente comprendidos y documentados.
 -   Reajustar la planificación del proyecto para reflejar los cambios en los requisitos, asegurando que todas las tareas y metas estén alineadas con las nuevas expectativas.
--   Mantener una comunicación continua con los stakeholders para asegurarse de que cualquier cambio adicional en los requisitos se identifique y se gestione de manera oportuna.
 
 * * *
 
