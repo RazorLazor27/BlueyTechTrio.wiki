@@ -37,10 +37,14 @@ Lo mismo se puede decir para los doctores, comparten muchas capacidades con los 
 - Realizan consultas y comparaciones de estudios previos.
 - Pueden requerir funciones de colaboración para discutir casos con radiólogos
 
-## Administradores del Sistema
+### Administradores del Sistema
 El personal tecnico responsable de la gestión y mantenimiento del sistema
 - Gestionan cuentas de usuarios y asignan roles y permisos
 - Gestionan los pacientes asignados a los doctores y radiologos
 
+# Diagrama de Contexto
+
+
+![Diagrama de Contexto](https://github.com/user-attachments/assets/688ab9d2-754f-438a-8fcf-381410260951)
 
 
