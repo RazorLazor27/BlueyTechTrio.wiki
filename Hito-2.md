@@ -16,7 +16,7 @@ Como radiólogo, quiero poder cargar múltiples imágenes DICOM desde mi disposi
 
 Como administrador del sistema, quiero poder definir vistas específicas según los roles de usuario para asegurar que cada tipo de usuario tenga acceso solo a las funcionalidades relevantes para su trabajo. 
 
-Criterios de aceptación: 
+**Criterios de aceptación: **
 
 3.  Dado que estoy configurando los permisos de usuario, cuando asigno un rol específico, entonces el sistema debe aplicar automáticamente la vista correspondiente a ese rol. 
     
@@ -40,7 +40,7 @@ Criterios de aceptación: 
 
 Como médico, quiero poder leer los informes asociados a las imágenes DICOM de un paciente para tener un contexto completo del estudio sin necesidad de cambiar de plataforma. 
 
-Criterios de aceptación: 
+**Criterios de aceptación: ** 
 
 7.  Dado que estoy visualizando la imagen DICOM de un paciente, cuando selecciono la opción de ver informe, entonces el sistema debe mostrar el informe asociado a esa imagen. 
     
@@ -52,7 +52,7 @@ Criterios de aceptación: 
 
 Como radiólogo, quiero poder hacer zoom en las imágenes DICOM para examinar detalles específicos con mayor precisión. 
 
-Criterios de aceptación: 
+**Criterios de aceptación: ** 
 
 9.  Dado que estoy viendo una imagen DICOM, cuando uso los controles de zoom, entonces la imagen debe ampliarse o reducirse de manera fluida. 
     
