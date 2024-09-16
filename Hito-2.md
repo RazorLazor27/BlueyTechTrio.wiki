@@ -4,7 +4,7 @@
 
 Como radiólogo, quiero poder cargar múltiples imágenes DICOM desde mi dispositivo local para visualizar y analizar varios estudios de pacientes de manera eficiente. 
 
-**Criterios de aceptación:** 
+** Criterios de aceptación:** 
 
 1.  Dado que estoy en la interfaz de carga, cuando selecciono múltiples archivos DICOM locales, entonces el sistema debe cargar todas las imágenes seleccionadas. 
     
@@ -16,7 +16,7 @@ Como radiólogo, quiero poder cargar múltiples imágenes DICOM desde mi disposi
 
 Como administrador del sistema, quiero poder definir vistas específicas según los roles de usuario para asegurar que cada tipo de usuario tenga acceso solo a las funcionalidades relevantes para su trabajo. 
 
-**Criterios de aceptación: **
+** Criterios de aceptación: **
 
 3.  Dado que estoy configurando los permisos de usuario, cuando asigno un rol específico, entonces el sistema debe aplicar automáticamente la vista correspondiente a ese rol. 
     
@@ -28,7 +28,7 @@ Como administrador del sistema, quiero poder definir vistas específicas según 
 
 Como usuario del sistema, quiero que mi sesión se mantenga consistente y segura para poder trabajar sin interrupciones y proteger la información confidencial. 
 
-Criterios de aceptación: 
+** Criterios de aceptación: **
 
 5.  Dado que he iniciado sesión, cuando estoy inactivo por un período prolongado, entonces el sistema debe cerrar mi sesión automáticamente por seguridad. 
     
