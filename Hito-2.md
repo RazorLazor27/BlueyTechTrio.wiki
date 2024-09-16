@@ -4,7 +4,7 @@
 
 Como radiólogo, quiero poder cargar múltiples imágenes DICOM desde mi dispositivo local para visualizar y analizar varios estudios de pacientes de manera eficiente. 
 
-** Criterios de aceptación:** 
+****Criterios de Aceptación:
 
 1.  Dado que estoy en la interfaz de carga, cuando selecciono múltiples archivos DICOM locales, entonces el sistema debe cargar todas las imágenes seleccionadas. 
     
