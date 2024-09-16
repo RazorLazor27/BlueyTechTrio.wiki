@@ -1,6 +1,6 @@
 Historias de Usuario 
 
-HU1: Carga de Múltiples Imágenes Locales 
+## HU1: Carga de Múltiples Imágenes Locales ##
 
 Como radiólogo, quiero poder cargar múltiples imágenes DICOM desde mi dispositivo local para visualizar y analizar varios estudios de pacientes de manera eficiente. 
 
