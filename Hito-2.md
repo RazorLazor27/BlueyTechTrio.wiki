@@ -19,3 +19,28 @@ Como grupo hemos determinado los siguientes criterios de exito para nuestro proy
 * Tiempos de respuesta rapidos para la busqueda y manipulación de las imagenes DICOM, mejorando la experiencia de usuario
 * Una alta taza de adopción por parte de los actores relevantes o clientes
 * Escalabilidad alta del proyecto, mediante pruebas de carga que demuestren las capacidades del sistema en volumenes de datos altos
+
+
+# Actores Relevantes
+
+### Radiologo
+Nuestra aplicación esta principalmente orientada a este trabajador de la salud, ya que el tiene las mayores interacciones con el sistema:
+
+- Visualizan y analizan imágenes DICOM de múltiples pacientes
+- Utilizan herramientas avanzadas como zoom y ajustes de contraste
+- Generan y acceden a informes radiológicos
+- Requieren una interfaz eficientes y comprendible para manejar grandes volúmenes de estudios
+
+### Doctores
+Lo mismo se puede decir para los doctores, comparten muchas capacidades con los radiologos pero con enfoques ligeramente distintos
+- Acceden a imágenes e informes de sus pacientes
+- Realizan consultas y comparaciones de estudios previos.
+- Pueden requerir funciones de colaboración para discutir casos con radiólogos
+
+## Administradores del Sistema
+El personal tecnico responsable de la gestión y mantenimiento del sistema
+- Gestionan cuentas de usuarios y asignan roles y permisos
+- Gestionan los pacientes asignados a los doctores y radiologos
+
+
+
