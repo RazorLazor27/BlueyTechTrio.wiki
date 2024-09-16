@@ -4,7 +4,7 @@
 
 Como radiólogo, quiero poder cargar múltiples imágenes DICOM desde mi dispositivo local para visualizar y analizar varios estudios de pacientes de manera eficiente. 
 
-Criterios de Aceptación:
+**Criterios de aceptación:**
 
 1.  Dado que estoy en la interfaz de carga, cuando selecciono múltiples archivos DICOM locales, entonces el sistema debe cargar todas las imágenes seleccionadas. 
     
@@ -28,7 +28,7 @@ Como administrador del sistema, quiero poder definir vistas específicas según 
 
 Como usuario del sistema, quiero que mi sesión se mantenga consistente y segura para poder trabajar sin interrupciones y proteger la información confidencial. 
 
-** Criterios de aceptación: **
+**Criterios de aceptación:**
 
 5.  Dado que he iniciado sesión, cuando estoy inactivo por un período prolongado, entonces el sistema debe cerrar mi sesión automáticamente por seguridad. 
     
@@ -40,7 +40,7 @@ Como usuario del sistema, quiero que mi sesión se mantenga consistente y segura
 
 Como médico, quiero poder leer los informes asociados a las imágenes DICOM de un paciente para tener un contexto completo del estudio sin necesidad de cambiar de plataforma. 
 
-**Criterios de aceptación: ** 
+**Criterios de aceptación:**
 
 7.  Dado que estoy visualizando la imagen DICOM de un paciente, cuando selecciono la opción de ver informe, entonces el sistema debe mostrar el informe asociado a esa imagen. 
     
@@ -52,7 +52,7 @@ Como médico, quiero poder leer los informes asociados a las imágenes DICOM de 
 
 Como radiólogo, quiero poder hacer zoom en las imágenes DICOM para examinar detalles específicos con mayor precisión. 
 
-**Criterios de aceptación: ** 
+**Criterios de aceptación:** 
 
 9.  Dado que estoy viendo una imagen DICOM, cuando uso los controles de zoom, entonces la imagen debe ampliarse o reducirse de manera fluida. 
     
