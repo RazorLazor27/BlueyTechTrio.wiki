@@ -1,6 +1,6 @@
-Historias de Usuario 
+#Historias de Usuario 
 
-## HU1: Carga de Múltiples Imágenes Locales ##
+### HU1: Carga de Múltiples Imágenes Locales
 
 Como radiólogo, quiero poder cargar múltiples imágenes DICOM desde mi dispositivo local para visualizar y analizar varios estudios de pacientes de manera eficiente. 
 
@@ -12,7 +12,7 @@ Criterios de aceptación: 
 2.  Dado que he cargado múltiples imágenes, cuando navego entre ellas, entonces debo poder cambiar de una imagen a otra sin problemas. 
     
 
-HU2: Vistas Personalizadas por Rol 
+### HU2: Vistas Personalizadas por Rol 
 
 Como administrador del sistema, quiero poder definir vistas específicas según los roles de usuario para asegurar que cada tipo de usuario tenga acceso solo a las funcionalidades relevantes para su trabajo. 
 
@@ -24,7 +24,7 @@ Criterios de aceptación: 
 4.  Dado que un usuario ha iniciado sesión, cuando accede a la plataforma, entonces solo debe ver las opciones y funcionalidades correspondientes a su rol asignado. 
     
 
-HU3: Consistencia de Sesión de Usuario 
+### HU3: Consistencia de Sesión de Usuario 
 
 Como usuario del sistema, quiero que mi sesión se mantenga consistente y segura para poder trabajar sin interrupciones y proteger la información confidencial. 
 
@@ -36,7 +36,7 @@ Criterios de aceptación: 
 6.  Dado que estoy trabajando en el sistema, cuando navego entre diferentes secciones, entonces mi sesión debe mantenerse activa y consistente. 
     
 
-HU4: Lectura de Informes en Imágenes de Pacientes 
+### HU4: Lectura de Informes en Imágenes de Pacientes 
 
 Como médico, quiero poder leer los informes asociados a las imágenes DICOM de un paciente para tener un contexto completo del estudio sin necesidad de cambiar de plataforma. 
 
@@ -48,7 +48,7 @@ Criterios de aceptación: 
 8.  Dado que estoy leyendo un informe, cuando necesito volver a la imagen, entonces debo poder hacerlo fácilmente sin perder mi lugar en el informe. 
     
 
-HU5: Funcionalidad de Zoom en Visualización de Imágenes 
+### HU5: Funcionalidad de Zoom en Visualización de Imágenes 
 
 Como radiólogo, quiero poder hacer zoom en las imágenes DICOM para examinar detalles específicos con mayor precisión. 
 
