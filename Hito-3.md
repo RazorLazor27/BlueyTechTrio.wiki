@@ -14,3 +14,7 @@ Para realizar esta HU se descompuso en tareas de la siguiente manera:
 # Pruebas Unitarias
 
 Para la realización de las pruebas unitarias se creo una carpeta dentro de "MERN" llamada "test", donde se adjunta toda la infomación pertinente a esto.
+
+# Arreglo entrega Hito-2 
+
+Dado el Feedback que nos proporsiono el ayudante en nuestra entrega anterior, agregamos los puntos que nos faltaron para una entrega mas completa.
