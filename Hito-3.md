@@ -15,6 +15,8 @@ Para realizar esta HU se descompuso en tareas de la siguiente manera:
 
 Para la realización de las pruebas unitarias se creo una carpeta dentro de "MERN" llamada "test", donde se adjunta toda la infomación pertinente a esto.
 
+Cabe destacar que para las pruebas de las API se utilizo el software "Postman" de manera local 
+
 # Arreglo entrega Hito-2 
 
 Dado el Feedback que nos proporsiono el ayudante en nuestra entrega anterior, agregamos los puntos que nos faltaron para una entrega mas completa.
