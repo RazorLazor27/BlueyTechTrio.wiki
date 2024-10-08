@@ -58,3 +58,7 @@ El personal tecnico responsable de la gestión y mantenimiento del sistema
 blablablabla
 
 # Planeación de las HU's usando Planning Poker
+
+![PP 1 - 2 - 3](https://github.com/user-attachments/assets/13d5f9f8-dc67-4b33-977c-2fc503291a83)     ![PP 4 - 5 - 6 - 7](https://github.com/user-attachments/assets/64b8e233-9230-46fc-b8bc-2fbec3c73c28)
+
+Para esta reunión ocupamos la pagina web https://planningpokeronline.com/ donde cada integrante tuvo su instancia para participar en la discusión y aporta sus ideas.
