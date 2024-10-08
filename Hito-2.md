@@ -53,10 +53,6 @@ El personal tecnico responsable de la gestión y mantenimiento del sistema
 ![Modelo de Dominio (2)](https://github.com/user-attachments/assets/b51d12be-bbbb-4fef-9a5f-44157ba82034)
 
 
-# Proceso Descrito por el cliente
-
-blablablabla
-
 # Planeación de las HU's usando Planning Poker
 
 ![PP 1 - 2 - 3](https://github.com/user-attachments/assets/13d5f9f8-dc67-4b33-977c-2fc503291a83)     ![PP 4 - 5 - 6 - 7](https://github.com/user-attachments/assets/64b8e233-9230-46fc-b8bc-2fbec3c73c28)
