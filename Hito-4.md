@@ -23,24 +23,24 @@ blablabla aqui va lo de la constanzo
 
 ## Itación de HU's
 
-### Pruebas de Funcionalidad: 
+### Pruebas de Funcionalidad
 
 Se realizaron pruebas en las funciones de login, sign up, y crear paciente, utilizando datos válidos para verificar que el código de estado “201 Created” se retornara correctamente, indicando que la solicitud se procesó exitosamente, y valores inválidos (sintaxis incorrecta o campos incompletos) para asegurar que se devolviera un código de estado “400 Bad Request”, junto con un mensaje de error claro. 
 
-### Resultados de pruebas:  
+### Resultados de pruebas
 
 Se identificó un problema en la implementación del login. A pesar de que se ingresaban todos los datos correctamente, el sistema respondía con un código de estado 200 OK. Este comportamiento no coincidía con el resultado esperado, por lo que se realizó una modificación en la definición del método de login para corregir esta discrepancia. 
 
 A pesar del problema en el login, los casos de prueba mostraron que las funciones en general están bien encaminadas, demostrando efectividad y eficiencia en su funcionamiento. Se confirmó que el software cumple con las medidas de seguridad necesarias, garantizando la protección de los datos sensibles de los usuarios. 
 
-### Evaluación de la Arquitectura:  
+### Evaluación de la Arquitectura
 
 El sistema debe tener la capacidad para estar operativo y accesible para los usuarios en el momento que necesiten acceder a los servicios que ofrece. En estas circunstancias, es importante que el sistema pueda manejar el aumento del tráfico sin fallos, logrando manejar una mayor carga de trabajo, manteniendo una arquitectura escalable y que permita recuperarse rápidamente de errores o fallos, permitiendo a los usuarios aprovechar las funcionalidades del software. 
 
 Es importante garantizar el rendimiento del sistema para procesar solicitudes y devolver respuestas. Un rendimiento deficiente puede llevar a tiempos de espera prolongados para los usuarios, lo que afecta la experiencia general, por lo que es crucial evitar puntos en el sistema que limiten la capacidad de procesamiento o el rendimiento general. 
 
 ### Reevaluación de Codigo en base a las experiencias de pruebas
-Este error fue solucionado en #12 
+Este error fue solucionado en [#12](https://github.com/RazorLazor27/BlueyTechTrio/issues/12#issue-2614947351) 
 
 ### Modificaciones de artefactos y codigo correspondiente:
 Aqui va lo que debería hacer el Nico y el Roberto
