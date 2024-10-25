@@ -19,7 +19,14 @@ En la parte de Avalability, nuestro proyecto logra estar hosteado en una página
 Finalmente, el concern de Performance, a lo largo del proyecto esto ha sido un tema de interés para el grupo, ya que contamos con los planes más básicos de los respectivos servicios que implementamos en nuestra solución (Amazon AWS, S3, Route53, MongoDB, etc.), por lo que es de vital importancia poder hacer operaciones optimizadas para evitar tener que empezar a pagar costos de uso que superen las cuotas de los planes gratuitos. También el servidor que nosotros ocupamos en AWS para hostear nuestra página demo fue escogido en la región más cercana a nosotros para mejorar cualquier problema de latencia que exista para la página. Aunque futuramente vamos a implementar una carga de imágenes online usando el servicio Amazon S3 y para realizar aquello tendremos que utilizar algún tipo de compresión de imágenes tales que podamos reducir la cantidad y el uso de banda ancha para poder mostrar las imágenes en pantalla sin sufrir perdidas a la calidad de la imagen o a la satisfacción del cliente 
 
 ### Trade-Offs
-blablabla aqui va lo de la constanzo
+1. Al enfocarnos en aumentar la comodidad del cliente con nuevas funcionalidades, facilitamos la introducción rápida y constante, lo que nos ayuda a mantener cierta flexibilidad a la hora de requerir nuevas actualizaciones. Sin embargo, esta misma capacidad de hacer modificaciones rápidamente puede llegar a impactar en la estabilidad del sistema si no se tiene un control adecuado de pruebas o si es que los cambios realizados no son validados.  
+Para esto, se pueden aumentar las pruebas que validen los cambios de forma que se establezcan límites claros, evitando regresiones en el funcionamiento, además de revisar el código continuamente durante las actualizaciones asegurándonos de que todo siga en funcionamiento.  
+
+2. Como buscamos mantener el sistema en funcionamiento 24/7 deberíamos contar con monitoreo y mecanismos de recuperación, lo cual aumenta el costo y la complejidad. Los recursos que están siendo utilizados en este momento pueden no ser adecuados a largo plazo, lo que podría limitar la disponibilidad del sistema en momentos de alta demanda.  
+Con esto en consideración, se deberían establecer políticas de escalabilidad bajo demanda, las que incrementen conforme el sistema lo requiera, por lo que se debe optimizar el uso de recursos de AWS buscando reducir el impacto en costos sin sacrificar la disponibilidad.  
+
+3. En la búsqueda de un sistema que mantenga un buen desempeño, es necesario optimizar operaciones y reducir la latencia de comunicación, lo que al igual que en el punto anterior, puede resultar en un aumento del costo, debido a que se requiere un mayor uso de almacenamiento o procesamiento, especialmente en ciertos casos como la compresión de imágenes. 
+Para mitigar este aumento del costo se pueden utilizar técnicas de compresión más eficientes para el almacenamiento, incluyendo un monitoreo constante del ancho de banda. También se pueden considerar prácticas como optimizar la base de datos. 
 
 ## Itación de HU's
 
@@ -40,7 +47,7 @@ El sistema debe tener la capacidad para estar operativo y accesible para los usu
 Es importante garantizar el rendimiento del sistema para procesar solicitudes y devolver respuestas. Un rendimiento deficiente puede llevar a tiempos de espera prolongados para los usuarios, lo que afecta la experiencia general, por lo que es crucial evitar puntos en el sistema que limiten la capacidad de procesamiento o el rendimiento general. 
 
 ### Reevaluación de Codigo en base a las experiencias de pruebas
-Este error fue solucionado en [#12](https://github.com/RazorLazor27/BlueyTechTrio/issues/12#issue-2614947351) 
+Todas las cambios realizados al codigo después de las experiencias de prueba se encuentra en [#12](https://github.com/RazorLazor27/BlueyTechTrio/issues/12#issue-2614947351) 
 
 ### Modificaciones de artefactos y codigo correspondiente:
 Aqui va lo que debería hacer el Nico y el Roberto
