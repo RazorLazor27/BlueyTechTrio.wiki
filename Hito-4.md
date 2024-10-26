@@ -49,5 +49,7 @@ Es importante garantizar el rendimiento del sistema para procesar solicitudes y 
 ### Reevaluación de Codigo en base a las experiencias de pruebas
 Todas las cambios realizados al codigo después de las experiencias de prueba se encuentra en [#12](https://github.com/RazorLazor27/BlueyTechTrio/issues/12#issue-2614947351) 
 
-### Modificaciones de artefactos y codigo correspondiente:
-Aqui va lo que debería hacer el Nico y el Roberto Aqui se establece un sistema de monitereo blablabla se soluciona en [#15](https://github.com/RazorLazor27/BlueyTechTrio/issues/15)
+### Modificaciones de artefactos y código correspondiente:
+Uno de los puntos que se mencionan en la parte de Avalability es "Transaction auditing and login", viendo esto, decidimos levantar una rama extra de la API dedicada a monitorear y registrar todos los procesos ligados a las conexiones con la base de datos, como lo son los logins logrados y fallados. Esto es el puntapié de un sistema de monitoreo mas complejo que será realizado en las siguientes entregas para tener un control mas preciso sobre todas las interacciones con el sistema.
+
+La solución se encuentra en: [#15](https://github.com/RazorLazor27/BlueyTechTrio/issues/15)
