@@ -50,4 +50,4 @@ Es importante garantizar el rendimiento del sistema para procesar solicitudes y 
 Todas las cambios realizados al codigo después de las experiencias de prueba se encuentra en [#12](https://github.com/RazorLazor27/BlueyTechTrio/issues/12#issue-2614947351) 
 
 ### Modificaciones de artefactos y codigo correspondiente:
-Aqui va lo que debería hacer el Nico y el Roberto
+Aqui va lo que debería hacer el Nico y el Roberto Aqui se establece un sistema de monitereo blablabla se soluciona en [#15](https://github.com/RazorLazor27/BlueyTechTrio/issues/15)
