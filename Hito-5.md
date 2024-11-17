@@ -1,0 +1,20 @@
+## Inspección de Codigo Sonarqube
+
+Después de la ejecución del software para inspeccionar el código, se obtuvieron los siguientes resultados:
+
+![Vision general](https://github.com/user-attachments/assets/632fe0d4-df22-42bd-b89a-39a6e12f4331)
+
+
+Profundizando en estos numero obtuvimos los siguientes detalles a mejorar:
+
+![Severidad Alta](https://github.com/user-attachments/assets/d14fbdbe-dccf-4bad-a903-649aee7b11f6)
+
+
+La mayoría de los problemas de seguridad alta tenian que ver con seguridad y la toma de datos proporcionados por el usuario a la hora de insertarlos en la base de datos, por lo que como equipo decidimos arreglar todos esos problemas en la HU #15 (agregar link)
+
+Continuando con la inspección llegamos a los siguientes problemas a arreglar:
+
+![Caso particular Medio](https://github.com/user-attachments/assets/bc66a321-2e6c-49e8-9242-8a9d1f79ffb9)
+
+Aqui ocurre un par de problemas interesantes, la mayoría de los errores en esta sección estan ligados a la manera en que estan estructuradas las librerias open-source que se utilizan para este programa (la carpeta node_modules para ser exactos). Por lo que la gran mayoría de estos errores estan fuera de nuestro alcance a la hora de poder arreglarlos, ya que las implementaciones que tengan estas librerías son hechas a mano y desconocemos si modificando algun punto ahí generaria otros problemas mas adelante en el programa. Por lo que como equipo hemos decidido que obviaremos estos quality issues de momento, no tenemos la capacidad para crear nuestras propias librerías base para poder resolver este tipo de problemas.
+
