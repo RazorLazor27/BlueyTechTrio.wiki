@@ -10,7 +10,7 @@ Profundizando en estos numero obtuvimos los siguientes detalles a mejorar:
 ![Severidad Alta](https://github.com/user-attachments/assets/d14fbdbe-dccf-4bad-a903-649aee7b11f6)
 
 
-La mayoría de los problemas de seguridad alta tenían que ver con seguridad y la toma de datos proporcionados por el usuario a la hora de insertarlos en la base de datos, por lo que como equipo decidimos arreglar todos esos problemas en la HU #15 (agregar link)
+La mayoría de los problemas de seguridad alta tenían que ver con seguridad y la toma de datos proporcionados por el usuario a la hora de insertarlos en la base de datos, por lo que como equipo decidimos arreglar todos esos problemas en la HU [#15](https://github.com/RazorLazor27/BlueyTechTrio/issues/17)
 
 Continuando con la inspección llegamos a los siguientes problemas a arreglar:
 
