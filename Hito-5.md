@@ -24,3 +24,23 @@ Dicho esto, en las branches [#18](https://github.com/RazorLazor27/BlueyTechTrio/
 
 
 
+## Mejoramiento de HU
+
+Como se menciono en el punto anterior, los quality issues que fueron corregidos estan en los siguientes links:
+- [#18](https://github.com/RazorLazor27/BlueyTechTrio/pull/18)
+- [#19](https://github.com/RazorLazor27/BlueyTechTrio/pull/19)
+
+#19 es una continuación de los arreglos comenzados en #18
+
+## Pruebas de carga Jmeter
+
+Para las pruebas de carga, utilizamos el software de Apache Jmeter. Aqui, los endpoints que decidimos probar fueron los endpoints de: 
+- Login
+- Creacion de Pacientes
+
+Escogimos estos 2 endpoints para realizar las pruebas ya que consideramos que en un ambiente natural, serían los 2 puntos mas utilizados por un hospital.
+
+En la carpeta 
+
+
+
