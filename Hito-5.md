@@ -18,3 +18,9 @@ Continuando con la inspección llegamos a los siguientes problemas a arreglar:
 
 Aqui ocurre un par de problemas interesantes, la mayoría de los errores en esta sección estan ligados a la manera en que estan estructuradas las librerias open-source que se utilizan para este programa (la carpeta node_modules para ser exactos). Por lo que la gran mayoría de estos errores estan fuera de nuestro alcance a la hora de poder arreglarlos, ya que las implementaciones que tengan estas librerías son hechas a mano y desconocemos si modificando algun punto ahí generaria otros problemas mas adelante en el programa. Por lo que como equipo hemos decidido que obviaremos estos quality issues de momento, no tenemos la capacidad para crear nuestras propias librerías base para poder resolver este tipo de problemas.
 
+Dicho esto, en las branches [#18](https://github.com/RazorLazor27/BlueyTechTrio/pull/18) y [#19](https://github.com/RazorLazor27/BlueyTechTrio/pull/19) se arreglan los problemas de seguridad, quedando así la pagina actual:
+
+![Post arreglar severidad alta](https://github.com/user-attachments/assets/01cc3ed1-62ff-4bcc-8e03-3b5d0930728c)
+
+
+
