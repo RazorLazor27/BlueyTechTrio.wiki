@@ -49,7 +49,11 @@ Un punto que cabe destacar de nuestras pruebas es que se las hicimos a la API le
 
 ## Volver a estimar las HU's 
 
+Para la estimación de HU's utilizamos la pagina [planningpokeronline.com](https://planningpokeronline.com/)
 
+Se nos pidio volver a estimar las 4 HU restantes, pero como ya terminamos la mayoría, solo tuvimos que volver a estimar 3 de estas.
 
+![image](https://github.com/user-attachments/assets/ba54cb7b-23af-4bf9-b7a5-6345a8d2a580)
 
-
+Como se puede ver en la imagen y comparandolo con los resultados del Hito 2, todos los story points han sido reducidos en varios puntos.
+Las diferencias de estas estimaciones se deben principalmente a que el equipo se ha acostumbrado a lo largo de las semanas a JavaScript y por ende se entiende de mejor manera el tiempo que las HU deberían durar
