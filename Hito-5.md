@@ -40,7 +40,16 @@ Para las pruebas de carga, utilizamos el software de Apache Jmeter. Aqui, los en
 
 Escogimos estos 2 endpoints para realizar las pruebas ya que consideramos que en un ambiente natural, serían los 2 puntos mas utilizados por un hospital.
 
-En la carpeta 
+En la carpeta /loadtest se pueden encontrar imagenes con los graficos e un par de archivos .csv con los datos pertinentes a las pruebas.
+Cabe destacar que nuestra API paso sin problema los tests de carga en los 2 puntos, manteniendo consistencia a lo largo de todos los casos de prueba.
+El response time se mantuvo bajo y el promedio fue mas que razonable para los casos probados (en promedio 120 milisegundos de respuesta para todas las pruebas), consideramos que se logro el resultado esperado ya que no tuvo problemas para manejar distintos tipos de cargas en tiempos de espera mínimos.
+
+Un punto que cabe destacar de nuestras pruebas es que se las hicimos a la API levantada de manera local, esto es mencionado debido al hecho de que tenemos una [pagina web](https://demo.blueytechtrio.site/) donde tenemos levantado nuestro repositorio de manera online utilizando los servicios de Amazon AWS, se podrían haber hecho las pruebas de carga a la API web que tenemos pero consideramos que sería innecesario ya que los servicios gratuitos que ofrece la compañia son bastante limitados en terminos de recursos disponibles, por lo que las pruebas solo habrían incurrido en la posibilidad de gastar los accesos gratis que te entregan y obtener tiempos de respuesta bastante bajos.
+
+
+## Volver a estimar las HU's 
+
+
 
 
 
